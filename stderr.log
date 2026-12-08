@@ -1,0 +1,18 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+2026-12-08T06:41:09.340126Z ERROR codex_core::tools::router: error=unsupported call: update_plan
+2026-12-08T06:42:16.501711Z ERROR codex_app_server::bespoke_event_handling: client approval request failed
+2026-12-08T06:42:16.536574Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"approval request failed\")" }
+2026-12-08T06:44:11.797989Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"Failed to create unified exec process: CreateProcessWithLogonW failed: 267\")" }
+2026-12-08T06:49:50.041071Z ERROR codex_app_server::bespoke_event_handling: client approval request failed
+2026-12-08T06:49:50.045644Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"approval request failed\")" }
+2026-12-08T06:51:59.177392Z ERROR codex_app_server::bespoke_event_handling: client approval request failed
+2026-12-08T06:51:59.214996Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"approval request failed\")" }
+2026-12-08T06:56:03.921619Z ERROR codex_app_server::bespoke_event_handling: client approval request failed
+2026-12-08T06:56:03.960141Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"approval request failed\")" }
+2026-12-08T06:56:07.551270Z ERROR codex_app_server::bespoke_event_handling: client approval request failed
+2026-12-08T06:56:07.590147Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"approval request failed\")" }
+2026-12-08T06:56:34.851482Z ERROR codex_app_server::bespoke_event_handling: client approval request failed
+2026-12-08T06:56:34.891289Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"approval request failed\")" }

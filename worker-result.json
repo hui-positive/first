@@ -1,0 +1,216 @@
+{
+  "artifact_manifest": "round-01/worker-01/artifact-manifest.json",
+  "artifact_manifest_data": {
+    "added": [
+      ".gitignore",
+      "README.md",
+      "backend/__init__.py",
+      "backend/app/__init__.py",
+      "backend/app/engine.py",
+      "backend/app/main.py",
+      "backend/app/models.py",
+      "backend/app/scenes.py",
+      "backend/requirements.txt",
+      "backend/tests/test_api.py",
+      "backend/tests/test_engine.py",
+      "frontend/index.html",
+      "frontend/package.json",
+      "frontend/src/App.tsx",
+      "frontend/src/api.ts",
+      "frontend/src/components/GameCanvas.tsx",
+      "frontend/src/game/renderer.ts",
+      "frontend/src/main.tsx",
+      "frontend/src/styles.css",
+      "frontend/src/types.ts",
+      "frontend/src/vite-env.d.ts",
+      "frontend/tsconfig.json",
+      "frontend/vite.config.ts",
+      "pyproject.toml"
+    ],
+    "artifacts": [
+      {
+        "path": ".gitignore",
+        "sha256": "92348710d18dbd7b54ad6171c8ec1e4fb9c023801655fcda35bd3f9c98f87251",
+        "size": 195
+      },
+      {
+        "path": "README.md",
+        "sha256": "2c5301e8051e7ae2a371aca45aa699ff4748de5c229d09236d90903760d4698d",
+        "size": 4619
+      },
+      {
+        "path": "backend/__init__.py",
+        "sha256": "9e8647cd0654fa86570fa3351172b03c179c2a6ad2d1014b1f82a22a39d2b46d",
+        "size": 41
+      },
+      {
+        "path": "backend/app/__init__.py",
+        "sha256": "8a93a668d4b562b070e6feb21a12b6753b5cf908d5b9e36630baf93fac905623",
+        "size": 56
+      },
+      {
+        "path": "backend/app/engine.py",
+        "sha256": "0c8863c7cf7f512df91a273d45e894422d1c00cc10fdd3b1e6778844c698fde5",
+        "size": 15244
+      },
+      {
+        "path": "backend/app/main.py",
+        "sha256": "3d837b97913fc76036fc6c54321524411edf905bc2557c82bd370f4f3a0db86e",
+        "size": 5996
+      },
+      {
+        "path": "backend/app/models.py",
+        "sha256": "20d0059af903dff19b2d0fce22e2a184ef55f8c9ce5390f6163e3d0662611a37",
+        "size": 4104
+      },
+      {
+        "path": "backend/app/scenes.py",
+        "sha256": "08d574293840cd0c6dd397980fb8bbd9f5b336b25baad60b4b0abbf988276087",
+        "size": 9275
+      },
+      {
+        "path": "backend/requirements.txt",
+        "sha256": "422f716b50e72c2da9821cb5668f85a2a19b16d527029870c62d39091efea44b",
+        "size": 102
+      },
+      {
+        "path": "backend/tests/test_api.py",
+        "sha256": "e2205017ddb19dc2627f116449d48f990e58ee5965b9af7c7c97aa7bf9694205",
+        "size": 2379
+      },
+      {
+        "path": "backend/tests/test_engine.py",
+        "sha256": "82b0b71b536d7045c1bf6a98289f3bfb4de14d73b91c2e4537ddbbf074a26c9a",
+        "size": 6500
+      },
+      {
+        "path": "frontend/index.html",
+        "sha256": "b509eff151909965c55da1f68aee28e84badad89f4fe0f2cdc09b3dbdd85218c",
+        "size": 469
+      },
+      {
+        "path": "frontend/package.json",
+        "sha256": "847096efac0f1f502890f969539c5d0fa3fd963cf8f15394f01e1d464aa3c4ba",
+        "size": 462
+      },
+      {
+        "path": "frontend/src/App.tsx",
+        "sha256": "2ae0d602da9dd6bf980052c2a759a7db5b02abb2ed07994ac84e986febb0be19",
+        "size": 19175
+      },
+      {
+        "path": "frontend/src/api.ts",
+        "sha256": "cacfecd6a5eed3583f7f0d65c52cda9b8d7c85ba7eee863cab4cdccc12145201",
+        "size": 1554
+      },
+      {
+        "path": "frontend/src/components/GameCanvas.tsx",
+        "sha256": "98f15fa339bc6f4857227bd7a556078ed3825a795d4423ef95a892a4e2698b8b",
+        "size": 1742
+      },
+      {
+        "path": "frontend/src/game/renderer.ts",
+        "sha256": "69fd4a032bcd043174e32a29e35c0a5f737c73e702dbed4d3f2d5eef40547aa7",
+        "size": 21596
+      },
+      {
+        "path": "frontend/src/main.tsx",
+        "sha256": "4e124eb66e0766da68c5fdf92c14555e4df2eabd343ad7b8371c70ccf45c92ce",
+        "size": 231
+      },
+      {
+        "path": "frontend/src/styles.css",
+        "sha256": "b7a618871e1f12ef6cae5fdabfb9e3668fa05af1ef71d19a8c74bc8988c6c2c1",
+        "size": 27076
+      },
+      {
+        "path": "frontend/src/types.ts",
+        "sha256": "e649efeddc8791954968e527bce22310406a05a7bbfb611ac0c17711a74ae583",
+        "size": 3025
+      },
+      {
+        "path": "frontend/src/vite-env.d.ts",
+        "sha256": "b440b802c2cfeac6a24eda510bd63c1f23c6ab5c52bcfe3a32a918dbad6b46c8",
+        "size": 37
+      },
+      {
+        "path": "frontend/tsconfig.json",
+        "sha256": "4f134abc5c3ca2fc7b985e9bcadec2ea88518c8d2183ba2be6ae0fab8a34282b",
+        "size": 524
+      },
+      {
+        "path": "frontend/vite.config.ts",
+        "sha256": "79075c5fc6525d58325ad64092a782094174c5e56b958629ba857fd57c64560e",
+        "size": 282
+      },
+      {
+        "path": "pyproject.toml",
+        "sha256": "9332f9d435949d42ff410af40c571f4a3097893b4de8368cb8f1fa201e9264a7",
+        "size": 585
+      }
+    ],
+    "baseline_file_count": 0,
+    "deleted": [],
+    "final_file_count": 24,
+    "modified": [],
+    "permission_changed": [],
+    "unchanged_count": 0
+  },
+  "artifacts": "round-01/worker-01/artifacts",
+  "events_jsonl": "events.jsonl",
+  "harness": {
+    "cli_version": null,
+    "model": null,
+    "model_provider": null,
+    "originator": null,
+    "source": null
+  },
+  "name": "worker-01",
+  "native_session": "native-session.jsonl",
+  "process": {
+    "command": [
+      "C:\\Users\\Admin\\AppData\\Roaming\\npm\\codex.CMD",
+      "exec",
+      "--json",
+      "--skip-git-repo-check",
+      "--cd",
+      "D:\\work\\deepseek-runs\\20261208T144052-5d4bbf57\\round-01\\worker-01\\workspace",
+      "--output-last-message",
+      "D:\\work\\deepseek-runs\\20261208T144052-5d4bbf57\\round-01\\worker-01\\final-response.md",
+      "--model",
+      "deepseek-chat",
+      "--sandbox",
+      "workspace-write",
+      "--config",
+      "model_provider=\"deepseek\"",
+      "--config",
+      "model=\"deepseek-chat\"",
+      "--config",
+      "model_providers.deepseek.name=\"DeepSeek\"",
+      "--config",
+      "model_providers.deepseek.base_url=\"https://api.deepseek.com/v1\"",
+      "--config",
+      "[REDACTED]",
+      "--config",
+      "model_providers.deepseek.wire_api=\"responses\"",
+      "--config",
+      "model_providers.deepseek.supports_websockets=false",
+      "-"
+    ],
+    "duration_seconds": 1017.597,
+    "ended_at": "2026-12-08T06:57:50.491981Z",
+    "exit_code": 0,
+    "pid": 2036,
+    "started_at": "2026-12-08T06:40:52.894941Z",
+    "status": "success",
+    "timed_out": false
+  },
+  "prompt": "round-01/worker-01/prompt-injected.md",
+  "prompt_sha256": "f22e7d3397e6553073fb4597250954412a8f660cac8202bfeb7e4f5832bf4097",
+  "response": "round-01/worker-01/final-response.md",
+  "round": 1,
+  "session_id": "01a25462-3928-7641-92f3-33403d22937a",
+  "stderr_log": "round-01/worker-01/stderr.log",
+  "stdout_log": "round-01/worker-01/stdout.log",
+  "workspace": "round-01/worker-01/workspace"
+}
