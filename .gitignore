@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.py315/
+.pydeps/
+
+# Node
+node_modules/
+.npm-cache/
+frontend/.vite/
+
+# Local runtime and visual checks
+.env
+.edge-*/
+.tmp/
+ui-*.png
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

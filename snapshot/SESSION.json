@@ -1,0 +1,11 @@
+{
+  "worker": "worker-01",
+  "session_id": "01a25514-a344-77b3-a2a7-866f34599635",
+  "model": "deepseek-flash",
+  "model_display_name": "DeepSeek-V4.1-Flash",
+  "model_provider": "deepseek",
+  "harness_cli_version": "0.174.0",
+  "originator": "codex_exec",
+  "source": "exec",
+  "artifact_file_count": 28
+}
