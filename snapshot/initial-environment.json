@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-12-08T09:55:45.462435Z",
+  "workspace": "D:\\work_finall\\20261208T175545-82c8745f\\round-01\\worker-02\\workspace",
+  "seed_source": null,
+  "system": {
+    "os": "Windows",
+    "shell": "powershell",
+    "python": "3.15",
+    "model": "deepseek-flash",
+    "model_display_name": "DeepSeek-V4.1-Flash",
+    "model_provider": "deepseek",
+    "harness_cli_version": "0.174.0"
+  },
+  "run_configuration": {
+    "sandbox": "workspace-write",
+    "retry_from": "previous",
+    "max_rounds": 3,
+    "workers": 2,
+    "project_dir": null
+  },
+  "workspace_file_count": 0,
+  "workspace_files": {}
+}
