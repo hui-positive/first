@@ -1,0 +1,40 @@
+{
+  "snapshot_kind": "shared_initial_runtime_environment",
+  "contains_product_code": false,
+  "contains_worker_identity": false,
+  "source_run": "D:\\work_finall\\20261208T175545-82c8745f",
+  "run_started_at": "2026-12-08T09:55:45.462435Z",
+  "requirement_sha256": "7aca8a78499ea51bb8431925ab7ce727b67c54fb124731c16782e8563eb8e661",
+  "runtime": {
+    "operating_system": "Windows",
+    "shell": "Windows PowerShell",
+    "python": "3.15.2",
+    "node": "26.14.0",
+    "sandbox": "workspace-write",
+    "network_access": "restricted",
+    "approval_policy": "never"
+  },
+  "model_runtime": {
+    "model": "deepseek-flash",
+    "display_name": "DeepSeek-V4.1-Flash",
+    "provider": "deepseek",
+    "base_url": "https://api.deepseek.com/v1",
+    "wire_api": "responses",
+    "harness": "Codex CLI 0.174.0",
+    "originator": "codex_exec"
+  },
+  "orchestration": {
+    "workers": 2,
+    "max_rounds": 3,
+    "retry_from": "previous",
+    "project_dir": null
+  },
+  "initial_workspace": {
+    "common_state_for_both_workers": true,
+    "seed_source": null,
+    "file_count_per_worker": 0,
+    "files_per_worker": []
+  },
+  "observation_method": "reconstructed_from_run_config_artifact_baseline_and_native_session_metadata",
+  "limitation": "The previous script version did not persist a live environment capture at process launch. The zero-file initial workspace is confirmed by baseline_file_count=0 in both worker artifact manifests."
+}
